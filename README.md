@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/nimble_echo_5426), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Between the Spaces](./practice/sql/between-the-spaces) | SQL | Medium | 2026-12-25 |
 | [While Supplies Last](./practice/sql/while-supplies-last) | SQL | Medium | 2026-12-25 |
 
 <!-- datadriven:index:end -->
