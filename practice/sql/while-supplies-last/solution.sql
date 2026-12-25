@@ -11,10 +11,10 @@ order by total_revenue desc;
 */
 SELECT
   category,
-  count(distinct product_name) as products_sold,
-  sum(total_amount) as total_revenue
+  COUNT(DISTINCT product_name) AS products_sold,
+  SUM(total_amount) AS total_revenue
 FROM transactions
 INNER JOIN products USING (product_id)
-where in_stock = 1
-group by category
-order by total_revenue desc;
+WHERE in_stock = 1
+GROUP BY category
+ORDER BY total_revenue DESC
